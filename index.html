@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>R.K Travels | Ooty</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: #f5f6ed;
+  color: #164b38;
+  font-family: Georgia, serif;
+}
+
+/* HEADER */
+
+header {
+  width: 100%;
+  padding: 25px 12px;
+  text-align: center;
+  background: linear-gradient(135deg,#073c2b,#145c43);
+  border-bottom: 3px solid #d9b64f;
+}
+
+.logo {
+  font-size: 42px;
+  font-weight: bold;
+  color: #f0d278;
+  letter-spacing: 4px;
+}
+
+header h1 {
+  font-size: 25px;
+  letter-spacing: 6px;
+  color: white;
+}
+
+header p {
+  color: #f0d278;
+  margin-top: 10px;
+  letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+
+nav {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 16px 8px;
+  background: #0b392b;
+}
+
+nav a {
+  color: #f0d278;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* HERO */
+
+.hero {
+  width: 100%;
+  min-height: 420px;
+  padding: 90px 15px;
+  text-align: center;
+  background:
+    linear-gradient(#073c2bd9,#073c2be8),
+    url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h2 {
+  font-size: 34px;
+  color: #f0d278;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: white;
+  font-size: 17px;
+  line-height: 2;
+}
+
+/* BUTTONS */
+
+.gold-btn {
+  display: inline-block;
+  padding: 13px 23px;
+  margin: 12px 5px;
+  background: linear-gradient(135deg,#f5dc83,#c59b36);
+  color: #103b2b;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* SECTIONS */
+
+.section {
+  width: 100%;
+  padding: 45px 15px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 29px;
+  color: #15513a;
+  margin-bottom: 25px;
+}
+
+/* CARDS */
+
+.car-card {
+  width: 100%;
+  max-width: 750px;
+  margin: 22px auto;
+  padding: 18px;
+  background: white;
+  border: 1px solid #d8bd61;
+  border-radius: 13px;
+  box-shadow: 0 5px 18px #0002;
+}
+
+.car-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 430px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #f1f1ed;
+}
+
+.car-card h3 {
+  color: #15513a;
+  margin: 17px 0;
+  font-size: 23px;
+}
+
+.car-card p {
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+/* SERVICES */
+
+.service {
+  width: 100%;
+  max-width: 700px;
+  padding: 18px;
+  margin: 12px auto;
+  border: 1px solid #c5a747;
+  background: white;
+  border-radius: 9px;
+  font-size: 17px;
+  color: #15513a;
+}
+
+/* FOOTER */
+
+footer {
+  width: 100%;
+  padding: 35px 15px;
+  text-align: center;
+  background: #073c2b;
+  border-top: 3px solid #d9b64f;
+  color: #f0d278;
+  line-height: 2.2;
+}
+
+footer h2 {
+  margin-bottom: 10px;
+}
+
+.contact-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 20px auto;
+}
+
+.contact-box a {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #e1bd54;
+  color: #103b2b;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:600px) {
+
+  .logo {
+    font-size: 34px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  nav {
+    gap: 15px;
+    padding: 14px 5px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 380px;
+    padding: 75px 12px;
+  }
+
+  .hero h2 {
+    font-size: 27px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .section {
+    padding: 35px 10px;
+  }
+
+  .section-title {
+    font-size: 25px;
+  }
+
+  .car-card {
+    padding: 12px;
+    margin: 18px auto;
+  }
+
+  .car-card h3 {
+    font-size: 21px;
+  }
+
+  .gold-btn {
+    padding: 12px 18px;
+    font-size: 13px;
+  }
+}
+
+/* FULL SCREEN WIDTH FIX */
+
+html, body {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+}
+
+header,
+nav,
+.hero,
+footer {
+    display: block;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: 0 !important;
+}
+
+.section {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.car-card {
+    width: 100% !important;
+    max-width: 750px;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+</style>
+<meta name="google-site-verification" content="8hNEDnIUQV0Mt2dpb3J4aaa-NyWe83sA-rNjP7s_5J0" />
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="logo">♛ R.K ♛</div>
+  <h1>TRAVELS</h1>
+  <p>ROYAL JOURNEYS • OOTY</p>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#cars">OUR CARS</a>
+  <a href="#services">SERVICES</a>
+  <a href="#contact">CONTACT</a>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero" id="home">
+
+  <h2>DISCOVER THE BEAUTY OF OOTY</h2>
+
+  <p>Experience Luxury. Travel With Comfort.</p>
+  <p>Your Trusted Travel Partner</p>
+
+  <a class="gold-btn" href="tel:6380905797">
+    CALL NOW
+  </a>
+
+  <a class="gold-btn" href="tel:9047041708">
+    CALL NOW 2
+  </a>
+
+  <br>
+
+  <a class="gold-btn" href="https://wa.me/916380905797">
+    WHATSAPP BOOKING
+  </a>
+
+</div>
+
+<!-- OUR CARS -->
+
+<section class="section" id="cars">
+
+  <h2 class="section-title">OUR PREMIUM CARS</h2>
+
+  <div class="car-card">
+
+    <img src="Images/innova.jpg"
+         class="car-photo"
+         alt="Toyota Innova">
+
+    <h3>TOYOTA INNOVA</h3>
+
+    <p>Premium Family Travel</p>
+    <p>Comfortable Long Distance Journey</p>
+
+    <a class="gold-btn"
+       href="https://wa.me/916380905797">
+       BOOK INNOVA
+    </a>
+
+  </div>
+
+  <div class="car-card">
+
+    <img src="Images/etios.jpg"
+         class="car-photo"
+         alt="Toyota Etios">
+
+    <h3>TOYOTA ETIOS</h3>
+
+    <p>Comfortable & Economical</p>
+    <p>Perfect for City and Outstation Trips</p>
+
+    <a class="gold-btn"
+       href="https://wa.me/916380905797">
+       BOOK ETIOS
+    </a>
+
+  </div>
+
+  <div class="car-card">
+
+    <img src="Images/Swift.jpg"
+     class="car-photo"
+     alt="Maruti Swift">
+
+    <h3>MARUTI SWIFT</h3>
+
+    <p>Smart & Stylish Travel</p>
+    <p>Perfect for Small Family Trips</p>
+
+    <a class="gold-btn"
+       href="https://wa.me/916380905797">
+       BOOK SWIFT
+    </a>
+
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="section" id="services">
+
+  <h2 class="section-title">OUR SERVICES</h2>
+
+  <div class="service">✦ Ooty Local Sightseeing</div>
+  <div class="service">✦ Airport Pickup & Drop</div>
+  <div class="service">✦ Outstation Trips</div>
+  <div class="service">✦ One Way Trip</div>
+  <div class="service">✦ Round Trip</div>
+  <div class="service">✦ Tour Packages</div>
+
+</section>
+
+<!-- CONTACT FOOTER -->
+
+<footer id="contact">
+
+  <h2>♛ R.K TRAVELS ♛</h2>
+
+  <p>Luxury Travel Experience</p>
+  <p>Ooty, Tamil Nadu</p>
+
+  <div class="contact-box">
+
+    <a href="tel:6380905797">
+      📞 CALL: 6380905797
+    </a>
+
+    <a href="tel:9047041708">
+      📞 CALL: 9047041708
+    </a>
+
+    <a href="https://wa.me/916380905797">
+      WHATSAPP: 6380905797
+    </a>
+
+    <a href="https://wa.me/919047041708">
+      WHATSAPP: 9047041708
+    </a>
+
+  </div>
+
+  <p>© 2026 R.K Travels</p>
+
+  <p>Ooty, Tamil Nadu</p>
+
+</footer>
+
+</body>
+</html>
